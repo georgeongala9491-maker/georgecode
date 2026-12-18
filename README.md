@@ -1,0 +1,2 @@
+# georgecode
+leaning first coding
